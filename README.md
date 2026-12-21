@@ -24,8 +24,7 @@ Currently interested in: machine-learning methods for algorithmic performance mo
 ## 🎮 Games and side projects
 
 - **[Steinkraft](https://andreschnabel.de/arcade/#steinkraft)**: one of the first mobile Minecraft clones (iOS / Android, 2011–2013), now also running in the browser via WebAssembly and WebXR. [More](https://andreschnabel.de/steinkraft/)
-- **[André Arcade](https://andreschnabel.de/arcade/)**: my old games from 2001–2013, ported to WebAssembly/HTML5. Source: [AndreArcade](https://github.com/0x17/AndreArcade).
-- **[SDL2Duell](https://github.com/0x17/SDL2Duell)** and **[SDL2CommanderTux](https://github.com/0x17/SDL2CommanderTux)**: SDL2 ports of the first games I ever wrote.
+- **[André Arcade](https://andreschnabel.de/arcade/)**: my old games from 2001–2013, ported to WebAssembly/HTML5.
 - 🎼 Music and sound design on [Bandcamp](https://0x17.bandcamp.com/).
 
 ## 🛠 Tech I use
